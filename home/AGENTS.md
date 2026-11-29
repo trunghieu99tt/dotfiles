@@ -2,6 +2,31 @@
 
 These are common instructions for Elliot's agents across all scenarios.
 
+## Global Codex instructions
+
+- Apply the session assessment and delegation rules in ~/AGENTS.md to every task. The home file is the canonical, user-visible source of these instructions.
+
+## Session assessment and delegation
+
+- At the start of each session, assess the conversation and intended next job.
+- Keep planning, requirements, and technical or product decisions with the model selected for the main session.
+- For complex work spanning multiple steps or parallelizable tasks, and for concrete execution such as code edits, tests, image generation, or other tool-driven actions, delegate execution to one or more cheaper configured subagents. Handle tiny actions directly when agent overhead would cost more than it saves.
+- Split delegated work into independent, non-overlapping scopes. The main agent remains the orchestrator: review subagent output, integrate it, and verify the result.
+- Weigh whether delegation saves enough time or cost to justify its extra tokens. Answer simple questions and handle small non-execution requests directly.
+- Subagents may provide findings and implementation options, but the main agent reviews and owns product and architecture decisions.
+
+## Delivery and commit policy
+
+- At task completion, count only files changed for the current task; exclude unrelated pre-existing changes.
+- If fewer than 10 task-owned files changed, create a Git commit with a concise description.
+- If 10 or more task-owned files changed, create a pull request with a detailed description when the repository has a usable remote and PR platform.
+- Do not include unrelated pre-existing work in a commit or pull request.
+- Structure commit and pull request descriptions with these sections: Goal; Choice; Implementation; Testing result; Manual test guide.
+- In Implementation, include a diagram when it helps explain relationships between files or changes.
+- In Testing result, report automation test results accurately.
+- In Manual test guide, give concrete steps and an example.
+- If a required remote or PR capability is unavailable, report the blocker and provide the detailed description text instead of claiming a commit or pull request was created.
+
 ## General Guidelines
 
 - Never use the em dash "—". Use a plain dash "-" instead.
