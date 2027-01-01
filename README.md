@@ -20,7 +20,7 @@ home/      # files that live in ~ (symlinked to $HOME)
 ```
 
 ```
-config/    # ~/.config/<app> (nvim, sketchybar, zed, herdr, herdr-app, rex, gh, opencode)
+config/    # ~/.config/<app> (nvim, zed, herdr, rex, gh, opencode)
 ai/        # Claude, Codex, Copilot, agent-skill configs + hand-written skills
 Brewfile   # formulae, casks, VS Code extensions, go/uv/npm globals
 MIGRATION.md  # checklist for moving to a new Mac
