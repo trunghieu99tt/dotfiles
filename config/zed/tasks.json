@@ -1,0 +1,11 @@
+[
+  {
+    "label": "C++: Build and Run",
+    "command": "clang++ -std=c++17 -Wall -Wextra \"$ZED_FILE\" -o \"$ZED_DIRNAME/$ZED_STEM\" && \"$ZED_DIRNAME/$ZED_STEM\"",
+    "cwd": "$ZED_DIRNAME",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "hide": "never"
+  }
+]

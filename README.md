@@ -13,10 +13,16 @@ home/      # files that live in ~ (symlinked to $HOME)
   .profile       # POSIX shell profile
   .p10k.zsh      # Powerlevel10k prompt theme
   .gitconfig     # Git user config
-  .yarnrc        # Yarn config
   AGENTS.md      # Global instructions for AI coding agents
   OPINIONS.md    # Technical viewpoints agents should follow
   VOICE.md       # Writing voice for posts/messages on your behalf
+```
+
+```
+config/    # ~/.config/<app> (zed, herdr, rex, gh, opencode)
+ai/        # Claude, Codex, Copilot, agent-skill configs + hand-written skills
+Brewfile   # formulae, casks, VS Code extensions, go/uv/npm globals
+MIGRATION.md  # checklist for moving to a new Mac
 ```
 
 ## Install
@@ -32,7 +38,7 @@ cd ~/code/dotfiles
 
 ## Notes
 
-- Secrets and machine-specific files are intentionally **not** tracked: shell histories, `~/.claude.json`, `~/.config/github-copilot` (auth tokens),
+- Secrets and machine-specific files are intentionally **not** tracked: shell histories, `~/.claude.json`, `~/.zshrc.local` (API keys), `~/.config/github-copilot` (auth tokens),
   `.zcompdump`, and `.viminfo`.
 - After installing, restart your terminal (and WezTerm with `Cmd+Q`) to pick up
   the new configs.
