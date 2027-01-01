@@ -13,14 +13,13 @@ home/      # files that live in ~ (symlinked to $HOME)
   .profile       # POSIX shell profile
   .p10k.zsh      # Powerlevel10k prompt theme
   .gitconfig     # Git user config
-  .yabairc       # yabai config
   AGENTS.md      # Global instructions for AI coding agents
   OPINIONS.md    # Technical viewpoints agents should follow
   VOICE.md       # Writing voice for posts/messages on your behalf
 ```
 
 ```
-config/    # ~/.config/<app> (nvim, zed, herdr, rex, gh, opencode)
+config/    # ~/.config/<app> (zed, herdr, rex, gh, opencode)
 ai/        # Claude, Codex, Copilot, agent-skill configs + hand-written skills
 Brewfile   # formulae, casks, VS Code extensions, go/uv/npm globals
 MIGRATION.md  # checklist for moving to a new Mac

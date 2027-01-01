@@ -44,17 +44,11 @@ for f in "$HOME_SRC"/*; do
 done
 shopt -u dotglob nullglob
 
-# config/<app>/* -> ~/.config/<app>/*  (nvim links as a whole dir, others per file
-# so app-written runtime state next to them stays untracked)
+# config/<app>/* -> ~/.config/<app>/*  (per file, so app-written runtime state stays untracked)
 for app in "$DOTFILES_DIR"/config/*/; do
-  name="$(basename "$app")"
-  if [[ "$name" == nvim ]]; then
-    link "${app%/}" "$HOME/.config/$name"
-  else
-    while IFS= read -r f; do
-      link "$f" "$HOME/.config/${f#"$DOTFILES_DIR/config/"}"
-    done < <(find "$app" -type f ! -name .DS_Store)
-  fi
+  while IFS= read -r f; do
+    link "$f" "$HOME/.config/${f#"$DOTFILES_DIR/config/"}"
+  done < <(find "$app" -type f ! -name .DS_Store)
 done
 
 # AI tool configs
