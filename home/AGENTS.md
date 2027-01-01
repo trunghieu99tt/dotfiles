@@ -26,6 +26,7 @@ These are common instructions for Elliot's agents across all scenarios.
 - In Testing result, report automation test results accurately.
 - In Manual test guide, give concrete steps and an example.
 - If a required remote or PR capability is unavailable, report the blocker and provide the detailed description text instead of claiming a commit or pull request was created.
+- Create a fresh git branch for each chat session. Don't overlap change with the existing branch / stale one. 
 
 ## General Guidelines
 

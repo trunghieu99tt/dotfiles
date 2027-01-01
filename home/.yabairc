@@ -1,0 +1,2 @@
+# Reserve SketchyBar: 32 px bar height + 4 px top offset.
+yabai -m config external_bar all:36:0

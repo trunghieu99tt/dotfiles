@@ -1,0 +1,26 @@
+{
+  "layouts": {
+    "main": {
+      "space_marks": "color",
+      "helpers": "show",
+      "pane_gaps": "off"
+    }
+  },
+  "zoom": 0.8999999761581421,
+  "sounds": {
+    "enabled": true
+  },
+  "font": "ZedMono Nerd Font Mono",
+  "font_size": 13,
+  "font_weight": 300,
+  "font_ligatures": false,
+  "terminal_rtl": false,
+  "terminal_line_height": 1,
+  "terminal_cell_width": 1,
+  "terminal_scroll_speed": 1,
+  "telemetry": false,
+  "minimum_contrast": 1,
+  "theme": "vesper",
+  "ui_font": "ZedMono Nerd Font Mono",
+  "appearance": "dark"
+}

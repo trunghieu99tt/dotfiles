@@ -1,0 +1,28 @@
+{
+  "colorMode": "high-contrast",
+  "disabledSkills": [],
+  "enabledPlugins": {},
+  "extraKnownMarketplaces": {
+    "understand-anything": {
+      "source": {
+        "source": "github",
+        "repo": "Egonex-AI/Understand-Anything"
+      }
+    }
+  },
+  "hooks": {
+    "sessionStart": [
+      {
+        "type": "command",
+        "bash": "bash '/Users/trunghieunguyen/.copilot/hooks/herdr-agent-state.sh'",
+        "timeoutSec": 10,
+        "_vsCodeCompat": "SessionStart"
+      }
+    ]
+  },
+  "logLevel": "all",
+  "theme": "high-contrast",
+  "model": "claude-sonnet-5",
+  "effortLevel": "high",
+  "contextTier": "long_context"
+}

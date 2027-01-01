@@ -1,0 +1,273 @@
+personality = "pragmatic"
+model = "gpt-6-luna"
+model_reasoning_effort = "medium"
+notify = ["/Users/trunghieunguyen/.codex/computer-use/Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient", "turn-ended"]
+service_tier = "default"
+
+[projects."/Users/trunghieunguyen/code/cpp"]
+trust_level = "trusted"
+
+[projects."/Users/trunghieunguyen/code/splitorderedlist"]
+trust_level = "trusted"
+
+[projects."/Users/trunghieunguyen/Documents/Codex/2026-07-14/create-a-scheduled-task-called-weekday"]
+trust_level = "trusted"
+
+[projects."/Users/trunghieunguyen/Documents/Codex/2026-07-14/linear-plugin-linear-openai-curated-remote"]
+trust_level = "trusted"
+
+[projects."/Users/trunghieunguyen/Documents/Codex/2026-07-14/github-plugin-github-openai-curated-remote"]
+trust_level = "trusted"
+
+[projects."/Users/trunghieunguyen/Documents/Codex/2026-07-14/google-drive-plugin-google-drive-openai"]
+trust_level = "trusted"
+
+[projects."/Users/trunghieunguyen/Documents/Codex/2026-07-14/aws-sa-prep-chatgpt-conversation-6a55a892"]
+trust_level = "trusted"
+
+[projects."/Users/trunghieunguyen/Documents/Codex/2026-07-14/gou"]
+trust_level = "trusted"
+
+[projects."/Users/trunghieunguyen/Documents/Codex/2026-07-15/new-chat"]
+trust_level = "trusted"
+
+[projects."/Users/trunghieunguyen/Documents/Codex/2026-07-17/wish-it-were-you"]
+trust_level = "trusted"
+
+[projects."/Users/trunghieunguyen/Documents/Codex/2026-07-23/i"]
+trust_level = "trusted"
+
+[projects."/Users/trunghieunguyen/Documents/Codex/2026-08-22/referenced-chatgpt-conversation-this-is-an"]
+trust_level = "trusted"
+
+[projects."/Users/trunghieunguyen/code/art"]
+trust_level = "trusted"
+
+[projects."/Users/trunghieunguyen/Documents/Codex/2026-08-26/referenced-chatgpt-conversation-this-is-an"]
+trust_level = "trusted"
+
+[projects."/Users/trunghieunguyen/code/WhoWroteThisShitV2"]
+trust_level = "trusted"
+
+[projects."/Users/trunghieunguyen/Documents/Codex/2026-09-01/computer-plugin-computer-use-openai-bundled"]
+trust_level = "trusted"
+
+[projects."/Users/trunghieunguyen/code/temp"]
+trust_level = "trusted"
+
+[projects."/Users/trunghieunguyen"]
+trust_level = "trusted"
+
+[projects."/Users/trunghieunguyen/code/firstmate"]
+trust_level = "trusted"
+
+[projects."/Users/trunghieunguyen/code"]
+trust_level = "trusted"
+
+[projects."/Users/trunghieunguyen/code/job-finder"]
+trust_level = "trusted"
+
+[projects."/Users/trunghieunguyen/code/gjson"]
+trust_level = "trusted"
+
+[projects."/Users/trunghieunguyen/code/go-template"]
+trust_level = "trusted"
+
+[projects."/Users/trunghieunguyen/code/Portfolio"]
+trust_level = "trusted"
+
+[plugins."github@openai-curated"]
+enabled = true
+
+[plugins."google-calendar@openai-curated"]
+enabled = true
+
+[plugins."slack@openai-curated"]
+enabled = true
+
+[plugins."visualize@openai-bundled"]
+enabled = true
+
+[plugins."documents@openai-primary-runtime"]
+enabled = true
+
+[plugins."pdf@openai-primary-runtime"]
+enabled = true
+
+[plugins."spreadsheets@openai-primary-runtime"]
+enabled = true
+
+[plugins."presentations@openai-primary-runtime"]
+enabled = true
+
+[plugins."template-creator@openai-primary-runtime"]
+enabled = true
+
+[plugins."browser@openai-bundled"]
+enabled = true
+
+[plugins."codex-app-tools@openai-bundled"]
+enabled = true
+
+[plugins."computer-use@openai-bundled"]
+enabled = true
+
+[plugins."unified-computer-use@openai-bundled"]
+enabled = true
+
+[plugins."ponytail@ponytail"]
+enabled = true
+
+[plugins."plan@openai-bundled"]
+enabled = true
+
+[plugins."taste-skill@taste-skill"]
+enabled = true
+
+[features]
+hooks = true
+js_repl = false
+
+[marketplaces.openai-bundled]
+source_type = "local"
+source = "/Users/trunghieunguyen/.codex/.tmp/bundled-marketplaces/openai-bundled"
+
+[marketplaces.openai-primary-runtime]
+source_type = "local"
+source = "/Users/trunghieunguyen/.cache/codex-runtimes/codex-primary-runtime/plugins/openai-primary-runtime"
+
+[marketplaces.ponytail]
+source_type = "git"
+source = "https://github.com/DietrichGebert/ponytail.git"
+
+[marketplaces.taste-skill]
+source_type = "git"
+source = "https://github.com/Leonxlnx/taste-skill.git"
+
+[desktop]
+conversationDetailMode = "STEPS_PROSE"
+ambient-suggestions-enabled = true
+preventSleepWhileRunning = true
+dock-icon-preference = "codex-system"
+avatar-overlay-mascot-width-px = 80
+appearanceTheme = "dark"
+appearanceLightCodeThemeId = "codex"
+appearanceDarkCodeThemeId = "catppuccin"
+reduced-motion-preference = "system"
+migratedFollowUpQueueToSteer = true
+accessibilityHighContrast = "system"
+
+[desktop.appearanceLightChromeTheme]
+accent = "#0169cc"
+accentSource = "chatgpt"
+contrast = 45
+ink = "#0d0d0d"
+opaqueWindows = true
+surface = "#ffffff"
+
+[desktop.appearanceLightChromeTheme.fonts]
+
+[desktop.appearanceLightChromeTheme.semanticColors]
+diffAdded = "#00a240"
+diffRemoved = "#e02e2a"
+skill = "#751ed9"
+
+[desktop.appearanceDarkChromeTheme]
+accent = "#cba6f7"
+accentSource = "custom"
+contrast = 60
+ink = "#cdd6f4"
+opaqueWindows = false
+surface = "#1e1e2e"
+
+[desktop.appearanceDarkChromeTheme.fonts]
+
+[desktop.appearanceDarkChromeTheme.semanticColors]
+diffAdded = "#a6e3a1"
+diffRemoved = "#f38ba8"
+skill = "#cba6f7"
+
+[shell_environment_policy.set]
+NODE_REPL_TRUSTED_BROWSER_CLIENT_SHA256S = "9230e2bd8b24b7ac7a0ba6774c64bf0d78ecdabbdd91d0ed627b02a587bae2df"
+
+[mcp_servers.node_repl]
+args = []
+command = "/Applications/ChatGPT.app/Contents/Resources/cua_node/bin/node_repl"
+env_vars = ["BROWSER_USE_ACCESS_EXECUTOR_ID", "BROWSER_USE_ACCESS_PIPE_PATH", "BROWSER_USE_ACCESS_VERIFYING_IDENTITY", "CODEX_APP_RUNTIME_CLI_PATH"]
+startup_timeout_sec = 120
+
+[mcp_servers.node_repl.env]
+NODE_REPL_NATIVE_PIPE_CONNECT_TIMEOUT_MS = "1000"
+NODE_REPL_NODE_MODULE_DIRS = "/Applications/ChatGPT.app/Contents/Resources/cua_node/lib/node_modules"
+NODE_REPL_NODE_PATH = "/Applications/ChatGPT.app/Contents/Resources/cua_node/bin/node"
+NODE_REPL_TRUSTED_CODE_PATHS = "/Users/trunghieunguyen/.codex:/Applications/ChatGPT.app/Contents/Resources/cua_node/lib/node_modules"
+CODEX_HOME = "/Users/trunghieunguyen/.codex"
+BROWSER_USE_AVAILABLE_BACKENDS = "chrome,iab,mcpapps"
+BROWSER_USE_TINYSKY_ENABLED = "1"
+NODE_REPL_INSTRUCTIONS_USE_CASE_BROWSER = ""
+NODE_REPL_INSTRUCTIONS_USE_CASE_CHROME = ""
+NODE_REPL_INSTRUCTIONS_USE_CASE_COMPUTER_USE = ""
+BROWSER_USE_CODEX_APP_BUILD_FLAVOR = "prod"
+BROWSER_USE_CODEX_APP_VERSION = "26.1218.102019"
+NODE_REPL_TRUSTED_SERVICES = '{"browser":"/Users/trunghieunguyen/.codex/plugins/cache/openai-bundled/browser/26.1218.102019/scripts/browser-service.mjs","sky":"@oai/sky/service"}'
+SKY_CUA_SERVICE_PATH = "/Users/trunghieunguyen/.codex/computer-use/Codex Computer Use.app"
+CODEX_CLI_PATH = "/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+NODE_REPL_LAZY_TRUSTED_WORKER = "0"
+SKY_ENABLE_AUDIO = "1"
+NODE_REPL_ENABLE_AUDIO = "1"
+SKY_AUDIO_MODEL_ALLOWLIST = '["gpt-6.3-astra"]'
+
+[mcp_servers.computer-use]
+command = "./Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient"
+args = ["mcp"]
+cwd = "."
+enabled = false
+
+[hooks.state]
+
+[hooks.state."/Users/trunghieunguyen/.codex/hooks.json:session_start:0:0"]
+trusted_hash = "sha256:0d3a4fffb2b4fc3f6821c20ce3f95ae55f381ac9d816dd9c3bf93b3c73bd0b65"
+
+[hooks.state."browser@openai-bundled:plugin.json#hooks[0]:subagent_stop:0:0"]
+trusted_hash = "sha256:2d941ada38ef1d54b6f5751c877d2219e81069061b50da10e4a8d7cd8896114d"
+
+[hooks.state."browser@openai-bundled:plugin.json#hooks[0]:stop:0:0"]
+trusted_hash = "sha256:317a07045dfc95aef2e80c55428a2f817e2768be867e3b1ef29a73da8636ae7f"
+
+[hooks.state."unified-computer-use@openai-bundled:plugin.json#hooks[0]:subagent_stop:0:0"]
+trusted_hash = "sha256:9dc8e6e56fe1aaed56eba99d13697c5e0737ee0980c5437991b3480efef75667"
+
+[hooks.state."unified-computer-use@openai-bundled:plugin.json#hooks[0]:stop:0:0"]
+trusted_hash = "sha256:f41fe6e03250f6b7048987873f93fb818aaef2f9a068e21a9899a7ac3d78659b"
+
+[hooks.state."/Users/trunghieunguyen/.codex/hooks.json:session_start:1:0"]
+trusted_hash = "sha256:42ad5843ba79bdd68be42269ac7b513889a767e052dda6c6c28079a53af982ee"
+
+[hooks.state."/Users/trunghieunguyen/.codex/hooks.json:session_start:2:0"]
+trusted_hash = "sha256:2035963d8116b7f9c8418a165ee1d22cc62fa076e6536be410a8534452869541"
+
+[hooks.state."ponytail@ponytail:hooks/claude-codex-hooks.json:session_start:0:0"]
+trusted_hash = "sha256:daf379e76869a7d247bb3242b5bff22323f3e5ef50562367ec4927f2c53ad0c3"
+trusted_content_hash = "sha256:4f42fbf09b68730ad6a0db30e0c46ed4f475d3ffd5877731404bc46572b15bc5"
+
+[hooks.state."ponytail@ponytail:hooks/claude-codex-hooks.json:user_prompt_submit:0:0"]
+trusted_hash = "sha256:42baa92dc2217962e020809202d3b220109ae2b8054aca82134e99ca8e79e0c3"
+trusted_content_hash = "sha256:4f42fbf09b68730ad6a0db30e0c46ed4f475d3ffd5877731404bc46572b15bc5"
+
+[hooks.state."ponytail@ponytail:hooks/claude-codex-hooks.json:subagent_start:0:0"]
+trusted_hash = "sha256:5bb9f1539103753f3ef32a26f36584f18ff49107f529fc3ea4a8f24e17f2686e"
+trusted_content_hash = "sha256:4f42fbf09b68730ad6a0db30e0c46ed4f475d3ffd5877731404bc46572b15bc5"
+
+[hooks.state."/Users/trunghieunguyen/.codex/hooks.json:session_start:3:0"]
+trusted_hash = "sha256:949317e59d8c6275facf9417b49e49705f3a5045eeb54b51c2fc4c837bbbfae2"
+
+[notice.model_migrations]
+"gpt-5.5" = "gpt-5.6-sol"
+
+[tui]
+screen_reader_detection_done = true
+theme = "catppuccin-macchiato"
+
+[tui.model_availability_nux]
+gpt-6-astra = 3
+"gpt-6.1-sol" = 4
