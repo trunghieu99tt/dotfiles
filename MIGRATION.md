@@ -51,7 +51,6 @@ Ardia, BetterDisplay, ChatGPT, Claude, Cra, Cursor, Discord, Google Chrome Dev, 
 Microsoft Teams, Microsoft To Do, Negative, Notion, Notion Calendar, OpenIDEA, Paseo, ProtonVPN,
 Rex, Slack, T3 Code (Beta), Telegram, Tor Browser, uTorrent Web, VLC, WhatsApp, Xcode, Zalo,
 Zed Preview, zoom.us, JetBrains Toolbox (GoLand, IntelliJ), VS Code Insiders.
-Also yabai and sketchybar via the taps in the Brewfile (`brew install asmvik/formulae/yabai felixkratz/formulae/sketchybar`) if you still use them; they are not currently installed as leaves.
 
 ## 5. Repos in ~/code with work that only exists on the old machine
 

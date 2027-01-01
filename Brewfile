@@ -1,5 +1,3 @@
-tap "asmvik/formulae", "https://github.com/asmvik/homebrew-formulae.git"
-tap "felixkratz/formulae", "https://github.com/FelixKratz/homebrew-formulae"
 tap "kunchenguid/tap"
 # Formatting tools for C, C++, Obj-C, Java, JavaScript, TypeScript
 brew "clang-format"
@@ -11,8 +9,6 @@ brew "git"
 brew "herdr"
 # Incremental parsing library
 brew "tree-sitter"
-# Ambitious Vim-fork focused on extensibility and agility
-brew "neovim"
 # Open-source, cross-platform JavaScript runtime environment
 brew "node"
 # Create, run, and share large language models (LLMs)
